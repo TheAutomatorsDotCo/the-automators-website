@@ -31,12 +31,12 @@ export function EpicDealsCaseStudy() {
 
   // Chart data
   const messagesData = {
-    labels: ['Typical', 'Peak'],
+    labels: ['Conversations opened'],
     datasets: [{
       label: 'Monthly Conversations',
-      data: [9000, 16000],
-      backgroundColor: ['#f59e0b', '#f97316'],
-      borderColor: ['#f59e0b', '#f97316'],
+      data: [17000],
+      backgroundColor: ['#f59e0b'],
+      borderColor: ['#f59e0b'],
       borderWidth: 2,
       borderRadius: 8,
     }],
@@ -81,7 +81,7 @@ export function EpicDealsCaseStudy() {
     scales: {
       y: {
         beginAtZero: true,
-        max: 18000,
+        max: 20000,
         grid: {
           color: '#ffffff0d',
         },
@@ -110,7 +110,7 @@ export function EpicDealsCaseStudy() {
     <div className="min-h-screen bg-gradient-to-br from-[#0f0f1e] via-[#1a1a2e] to-[#0f0f1e] pb-16 sm:pb-20">
       <SEO
         title="Epic Deals Case Study - Scaling Trust in South Africa's Tech Market"
-        description={`Discover how The Automators helped Epic Deals handle ${EPIC_DEALS_VOLUME} ${EPIC_DEALS_VOLUME_LABEL.toLowerCase()} with AI automation, achieving 99.9% reliability while competing with teams twice their size.`}
+        description="About 17,000 conversations a month are opened in Epic Deals' customer inbox, across WhatsApp, the website, Messenger and email. Of the questions our AI assistant takes on, about 96% are answered without a handoff, and it replies in under 20 seconds. Response reliability is 99.9%."
         path="/case-studies/epic-deals"
         type="article"
         keywords="AI chatbot case study, pre-owned tech marketplace automation, customer service automation, trade-in automation, South Africa tech business"
@@ -125,7 +125,7 @@ export function EpicDealsCaseStudy() {
             "dateModified": "2026-08-31",
             "image": "https://www.theautomators.co/ed-logo.svg",
             "url": "https://www.theautomators.co/case-studies/epic-deals",
-            "description": `Discover how The Automators helped Epic Deals handle ${EPIC_DEALS_VOLUME} ${EPIC_DEALS_VOLUME_LABEL.toLowerCase()} with AI automation, achieving 99.9% reliability while competing with teams twice their size.`
+            "description": "About 17,000 conversations a month are opened in Epic Deals' customer inbox, across WhatsApp, the website, Messenger and email. Of the questions our AI assistant takes on, about 96% are answered without a handoff, and it replies in under 20 seconds. Response reliability is 99.9%."
           },
           {
             "@context": "https://schema.org",
@@ -183,7 +183,8 @@ export function EpicDealsCaseStudy() {
             {/* Messages Card with Chart */}
             <div className="glass rounded-2xl sm:rounded-3xl p-6 sm:p-8 border border-white/10">
               <p className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-2 leading-tight">{EPIC_DEALS_VOLUME}</p>
-              <p className="text-2xl sm:text-3xl text-white/70 mb-4 sm:mb-6">{EPIC_DEALS_VOLUME_LABEL}</p>
+              <p className="text-2xl sm:text-3xl text-white/70 mb-2">{EPIC_DEALS_VOLUME_LABEL}</p>
+              <p className="text-sm text-white/50 mb-4">Customers sent about 37,000 messages in that month.</p>
               <div className="h-40 sm:h-48">
                 <Bar data={messagesData} options={barOptions} />
               </div>
@@ -218,6 +219,7 @@ export function EpicDealsCaseStudy() {
               <p className="text-3xl sm:text-4xl text-white/70 text-center">99.9% response reliability around the clock.</p>
             </div>
           </div>
+          <p className="text-sm text-white/50 text-center mt-6">Figures: Chatwoot and n8n data, 29 Oct to 28 Nov 2026</p>
         </div>
       </section>
 
@@ -322,12 +324,12 @@ export function EpicDealsCaseStudy() {
                   <div>
                     <h3 className="text-3xl sm:text-4xl font-bold text-white mb-2 sm:mb-3">Seamless Escalation</h3>
                     <p className="text-3xl sm:text-4xl text-white/70 leading-relaxed mb-4">
-                      The AI handles 95%+ of inquiries autonomously. For complex cases requiring human judgment, it seamlessly transfers to team members with full context preserved: no customer ever has to repeat themselves.
+                      Of the questions our AI assistant takes on, about 96% are answered without a handoff, and it replies in under 20 seconds. For complex cases requiring human judgment, it seamlessly transfers to team members with full context preserved: no customer ever has to repeat themselves.
                     </p>
                   </div>
                   <div className="glass bg-amber-500/10 border border-amber-500/20 rounded-xl p-4 sm:p-6">
                     <p className="text-3xl sm:text-4xl text-white/90 leading-relaxed">
-                      <strong className="text-amber-400">The Result:</strong> {EPIC_DEALS_VOLUME} {EPIC_DEALS_VOLUME_LABEL.toLowerCase()} handled with zero handoff queue, empowering the team to focus on high-value customer interactions.
+                      <strong className="text-amber-400">The Result:</strong> About 17,000 conversations a month are opened in Epic Deals' customer inbox, across WhatsApp, the website, Messenger and email. Of the questions our AI assistant takes on, about 96% are answered without a handoff, and it replies in under 20 seconds.
                     </p>
                   </div>
                 </div>
@@ -396,8 +398,8 @@ export function EpicDealsCaseStudy() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10">
             <div className="glass rounded-2xl p-6 sm:p-8 border border-white/10 text-center">
               <span className="text-3xl sm:text-4xl font-bold text-amber-400 mb-2 block">{EPIC_DEALS_VOLUME}</span>
-              <p className="text-2xl sm:text-3xl font-bold text-white mb-2">Conversations a month</p>
-              <p className="text-base sm:text-lg text-white/70">Handled seamlessly at peak volumes</p>
+              <p className="text-2xl sm:text-3xl font-bold text-white mb-2">{EPIC_DEALS_VOLUME_LABEL}</p>
+              <p className="text-base sm:text-lg text-white/70">Opened in Epic Deals' customer inbox</p>
             </div>
 
             <div className="glass rounded-2xl p-6 sm:p-8 border border-white/10 text-center">
@@ -425,11 +427,12 @@ export function EpicDealsCaseStudy() {
             </div>
 
             <div className="glass rounded-2xl p-6 sm:p-8 border border-white/10 text-center">
-              <span className="text-5xl sm:text-6xl font-bold text-emerald-400 mb-2 block">0</span>
-              <p className="text-2xl sm:text-3xl font-bold text-white mb-2">Handoff Queue</p>
-              <p className="text-base sm:text-lg text-white/70">AI handles 95%+ autonomously</p>
+              <span className="text-5xl sm:text-6xl font-bold text-emerald-400 mb-2 block">96%</span>
+              <p className="text-2xl sm:text-3xl font-bold text-white mb-2">of questions our AI assistant takes on answered without a handoff</p>
+              <p className="text-base sm:text-lg text-white/70">Replies in under 20 seconds</p>
             </div>
           </div>
+          <p className="text-sm text-white/50 text-center mt-6">Figures: Chatwoot and n8n data, 29 Oct to 28 Nov 2026</p>
         </div>
       </section>
 

@@ -2,10 +2,10 @@
  * Canonical Epic Deals chatbot volume. Use this string on the case study,
  * listing page, and /chatbots-for-ecommerce so the cold-email funnel never
  * quotes a second number. Unit is conversations (not messages).
- * Cold email copy must match: "9,000 to 16,000 conversations a month".
+ * Cold email copy must match: "About 17,000 conversations a month are opened in Epic Deals' customer inbox."
  */
-export const EPIC_DEALS_VOLUME = '9,000 to 16,000';
-export const EPIC_DEALS_VOLUME_LABEL = 'Conversations a month';
+export const EPIC_DEALS_VOLUME = 'About 17,000';
+export const EPIC_DEALS_VOLUME_LABEL = 'Conversations opened a month';
 
 export interface RelatedCaseStudy {
   id: string;
@@ -45,7 +45,7 @@ export const allCaseStudies: RelatedCaseStudy[] = [
     id: 'epic-deals',
     company: 'Epic Deals',
     title: 'Scaling Trust in Tech',
-    description: `${EPIC_DEALS_VOLUME} ${EPIC_DEALS_VOLUME_LABEL.toLowerCase()} handled with 99.9% reliability via AI automation.`,
+    description: `About 17,000 conversations a month are opened in Epic Deals' customer inbox, with 99.9% response reliability.`,
     slug: '/case-studies/epic-deals',
     gradient: 'from-amber-500 to-orange-500',
   },
