@@ -217,13 +217,13 @@ const PROOF_STATS = [
   {
     value: EPIC_DEALS_VOLUME,
     label: EPIC_DEALS_VOLUME_LABEL,
-    sub: 'Handled for one South African store',
+    sub: "Opened in Epic Deals' customer inbox",
     wide: true,
   },
   {
-    value: '95%+',
-    label: 'Handled without a human',
-    sub: 'Escalated with full context when not',
+    value: '96%',
+    label: 'of questions our AI assistant takes on answered without a handoff',
+    sub: 'Replies in under 20 seconds',
     wide: false,
   },
   {
