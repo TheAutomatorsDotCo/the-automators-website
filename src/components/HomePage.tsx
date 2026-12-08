@@ -68,7 +68,7 @@ export function HomePage() {
     <div className="min-h-screen bg-gradient-to-br from-[#0f0f1e] via-[#1a1a2e] to-[#0f0f1e]">
       <SEO
         title="Business Automation Solutions"
-        description="Transform your business with automation solutions. Eliminate repetitive tasks, save 15+ hours per week, and scale faster. Get started today."
+        description="Transform your business with automation solutions. Eliminate repetitive tasks and scale faster. Get started today."
         path="/"
         keywords="business automation solutions, workflow automation services, business process automation, automate business tasks, automation solutions for small business"
         structuredData={[

@@ -2777,9 +2777,11 @@ html {
 /*
   Cookie consent banner positioning.
   On mobile, lift the banner above the chat widget launcher (Chatwoot bubble)
-  which occupies bottom-right corner at approximately bottom: 24px, height: 48px.
-  On desktop (sm: 40rem+), the banner can sit at the bottom since there's
-  enough horizontal space that the buttons don't overlap the chat launcher.
+  and compact the card so it sits below the homepage hero CTAs (How We Help,
+  Take Assessment) at 390x844 instead of covering them. pointer-events on
+  the wrapper is none so leftover padding does not steal taps on those buttons.
+  On desktop (sm: 40rem+), the banner sits at the bottom unchanged; hero CTAs
+  are higher on the page so they are not covered.
 */
 .cookie-banner {
   position: fixed;
@@ -2788,6 +2790,39 @@ html {
   z-index: 50;
   padding: 1rem;
   bottom: 5rem; /* Clear the chat widget on mobile */
+  pointer-events: none;
+}
+
+.cookie-banner > * {
+  pointer-events: auto;
+}
+
+@media (max-width: 39.999rem) {
+  .cookie-banner {
+    padding: 0.5rem 0.75rem;
+  }
+
+  .cookie-banner .glass {
+    padding: 0.5rem 0.75rem;
+  }
+
+  .cookie-banner .glass > .flex {
+    gap: 0.5rem;
+  }
+
+  .cookie-banner .cookie-banner-icon {
+    display: none;
+  }
+
+  .cookie-banner p {
+    font-size: 0.75rem;
+    line-height: 1.25;
+  }
+
+  .cookie-banner button {
+    padding: 0.375rem 0.75rem;
+    font-size: 0.75rem;
+  }
 }
 
 @media (min-width: 40rem) {

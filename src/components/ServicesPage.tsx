@@ -25,11 +25,11 @@ export function ServicesPage() {
     },
     {
       question: 'How much does automation cost?',
-      answer: 'Our automation services cost approximately 25% of hiring a full-time employee for the same tasks. Pricing varies based on complexity and scope. Visit our pricing page for detailed information or schedule a free consultation for a custom quote.',
+      answer: 'Pricing varies based on complexity and scope. Visit our pricing page for detailed information or schedule a free consultation for a custom quote.',
     },
     {
       question: 'What ROI can I expect from automation?',
-      answer: 'Most clients save 15+ hours per week and see ROI within 2-3 months. Benefits include reduced labor costs, fewer errors, faster processing times, and the ability to scale without adding headcount.',
+      answer: 'Most clients see ROI within 2-3 months. Benefits include reduced labor costs, fewer errors, faster processing times, and the ability to scale without adding headcount.',
     },
     {
       question: 'Do you offer ongoing support?',
@@ -122,7 +122,7 @@ export function ServicesPage() {
     <div className="min-h-screen bg-gradient-to-br from-[#0f0f1e] via-[#1a1a2e] to-[#0f0f1e]">
       <SEO
         title="Business Automation Services | Workflow & AI Solutions"
-        description="Professional automation services: Workflow automation, AI Voice Agents, and Chatbots. Save 15+ hours/week at 25% the cost of hiring. Flexible payment options. Get started today."
+        description="Professional automation services: Workflow automation, AI Voice Agents, and Chatbots. Flexible payment options. Get started today."
         path="/services"
         keywords="business automation services, workflow automation services, automation consulting services, business process automation services, automation solutions provider"
         structuredData={[
@@ -276,7 +276,7 @@ export function ServicesPage() {
                 "name": "How much does automation cost?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Our automation services cost approximately 25% of hiring a full-time employee for the same tasks. Pricing varies based on complexity and scope."
+                  "text": "Pricing varies based on complexity and scope."
                 }
               },
               {
@@ -284,7 +284,7 @@ export function ServicesPage() {
                 "name": "What ROI can I expect from automation?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Most clients save 15+ hours per week and see ROI within 2-3 months. Benefits include reduced labor costs, fewer errors, faster processing times, and the ability to scale without adding headcount."
+                  "text": "Most clients see ROI within 2-3 months. Benefits include reduced labor costs, fewer errors, faster processing times, and the ability to scale without adding headcount."
                 }
               }
             ]
@@ -453,15 +453,14 @@ export function ServicesPage() {
         <div className="container mx-auto max-w-6xl relative z-10">
           <div className="text-center mb-12 sm:mb-16">
             <h2 className="text-5xl sm:text-6xl md:text-7xl gradient-text mb-4 sm:mb-6">Affordable Pricing</h2>
-            <p className="text-2xl sm:text-3xl text-white/60 max-w-3xl mx-auto mb-6">
-              We aim to automate your work at only 25% of the cost of hiring a human to do it, without all the costs of hiring and the mistakes humans can make.
-            </p>
-            <Link
-              to="/pricing"
-              className="inline-flex items-center text-indigo-400 hover:text-indigo-300 transition-colors text-lg sm:text-xl"
-            >
-              View detailed automation pricing →
-            </Link>
+            <div>
+              <Link
+                to="/pricing"
+                className="inline-flex items-center text-indigo-400 hover:text-indigo-300 transition-colors text-lg sm:text-xl"
+              >
+                View detailed automation pricing →
+              </Link>
+            </div>
           </div>
 
           <div className="grid md:grid-cols-2 gap-4 sm:gap-6">

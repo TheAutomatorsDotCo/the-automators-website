@@ -70,7 +70,6 @@ export function ChatbotsPage() {
   ];
 
   const benefits = [
-    { metric: '80%', label: 'Lower Support Costs', description: 'Reduce customer service expenses significantly' },
     { metric: '24/7', label: 'Always Available', description: 'Never miss a customer inquiry again' },
     { metric: '3x', label: 'Faster Response', description: 'Instant replies vs hours of wait time' },
   ];
@@ -79,7 +78,7 @@ export function ChatbotsPage() {
     <div className="min-h-screen bg-gradient-to-br from-[#0f0f1e] via-[#1a1a2e] to-[#0f0f1e]">
       <SEO
         title="AI Chatbots for Business | 24/7 Customer Support"
-        description="Custom AI chatbot development for businesses. 24/7 customer support, lead generation, and sales automation. Try interactive demos. Lower support costs by 80%."
+        description="Custom AI chatbot development for businesses. 24/7 customer support, lead generation, and sales automation. Try interactive demos."
         path="/services/chatbots"
         keywords="AI chatbots, chatbot development, AI chatbot for business, customer service chatbot, chatbot solutions, conversational AI chatbot, business chatbot"
         structuredData={[
@@ -211,7 +210,7 @@ export function ChatbotsPage() {
               See the measurable impact AI chatbots have on customer support costs, availability, and response times
             </p>
           </div>
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
             {benefits.map((benefit, index) => (
               <div key={index} className="text-center p-8 rounded-3xl glass border border-white/10">
                 <div className="text-5xl sm:text-6xl gradient-text mb-4">{benefit.metric}</div>

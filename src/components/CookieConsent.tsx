@@ -55,7 +55,7 @@ export function CookieConsent() {
         <div className="glass border border-white/10 rounded-2xl p-4 sm:p-6 shadow-2xl">
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
             <div className="flex items-start gap-3 flex-1">
-              <div className="p-2 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-500 text-white flex-shrink-0">
+              <div className="cookie-banner-icon p-2 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-500 text-white flex-shrink-0">
                 <Cookie className="w-5 h-5" />
               </div>
               <div className="flex-1">
