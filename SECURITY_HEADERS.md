@@ -13,8 +13,8 @@ How the security headers for theautomators.co are set, and the rules for changin
 
 ### The apex rule
 
-- Match: path `/:path*`, host equals `theautomators.co`
-- Action: redirect 308 to `https://www.theautomators.co/:path*` (the query string is kept)
+- Match: path regex `^/(.*)$`, host regex `^theautomators\.co$`
+- Action: permanent redirect (308) to `https://www.theautomators.co/$1` (the query string is kept)
 - Response headers set by the rule:
 
 | Header | Value |
@@ -24,6 +24,10 @@ How the security headers for theautomators.co are set, and the rules for changin
 | `X-Frame-Options` | `DENY` |
 | `Content-Security-Policy` | `default-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'` |
 | `Referrer-Policy` | `strict-origin-when-cross-origin` |
+
+The rule uses regex mode because the simpler pattern syntax (`/:path*` → `https://www.theautomators.co/:path*`) redirected to a literal `/:path*` path and gave a 404. The regex `^/(.*)$` with destination `$1` correctly captures and substitutes the path.
+
+**Rollback:** In Vercel Domains, set `theautomators.co` to redirect to `www.theautomators.co` with 307. This restores the pre-fix behaviour (domain redirect without the security headers).
 
 ## Why the apex is not handled in vercel.json
 
