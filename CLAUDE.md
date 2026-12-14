@@ -43,3 +43,12 @@ Each route maps to a page component in `src/components/`. Case study pages live 
 ### Prerender environment detection
 
 `scripts/prerender.mjs` auto-detects the platform: on Linux (Vercel/CI) it uses `@sparticuz/chromium` + `puppeteer-core`; on Windows/Mac it uses the bundled `puppeteer` binary.
+
+## Security headers
+
+Read [`SECURITY_HEADERS.md`](SECURITY_HEADERS.md) before changing headers or redirects in `vercel.json`, adding Routing Middleware, or touching the apex domain. In short:
+
+- `theautomators.co` (apex) is redirected to `www` by a Vercel Project Routing Rule (dashboard > CDN > Routing Rules), not by this repo. The rule also sets the apex security headers. Don't recreate the redirect in `vercel.json`: Vercel applies `redirects` before `headers`, so it would go out without them.
+- Don't replace the CSP in `vercel.json` with a generic strict policy; it would break Google Tag Manager, Turnstile, Fillout and the Chatwoot widget.
+- Don't add CORS headers or HSTS `preload` without reading the rules in that file.
+- Check the live headers with `npm run check:headers`.
