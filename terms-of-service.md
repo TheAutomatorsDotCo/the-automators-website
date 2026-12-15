@@ -116,7 +116,7 @@ We use reasonable efforts to keep the services we run available and working prop
 
 - We may need to pause a service for maintenance, updates or security reasons. Where we can, we'll give you notice.
 - Support and any service levels are set out in your project agreement or support plan.
-- Our support hours are Monday to Friday, 08:00 to 17:00 SAST, excluding South African public holidays, unless your agreement says otherwise.
+- Our support hours are Monday to Friday, 09:00 to 17:00 SAST, excluding South African public holidays, unless your agreement says otherwise.
 
 ## 12. Intellectual property
 
@@ -264,7 +264,7 @@ Nothing in this section stops either of us from asking a court for urgent relief
 The Automators (Pty) Ltd
 1 Vergenoegd Bordeaux Estate, Ametis Street, Klerksdorp, North West, 2572, South Africa
 Service area: South Africa
-Hours: Monday to Friday, 08:00 to 17:00 SAST
+Hours: Monday to Friday, 09:00 to 17:00 SAST
 
 - Email: [sales@theautomators.co](mailto:sales@theautomators.co)
 - WhatsApp: [079 029 9611](https://wa.me/27790299611)

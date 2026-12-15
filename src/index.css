@@ -2831,3 +2831,69 @@ html {
     padding: 1.5rem;
   }
 }
+
+/* Privacy policy tables: stack at phone width so cells stay readable at 390px */
+.policy-table [data-slot="table-cell"],
+.policy-table [data-slot="table-head"] {
+  white-space: normal;
+}
+
+@media (max-width: 39.999rem) {
+  .policy-table [data-slot="table-container"] {
+    overflow-x: visible;
+  }
+
+  .policy-table table,
+  .policy-table thead,
+  .policy-table tbody,
+  .policy-table th,
+  .policy-table td,
+  .policy-table tr {
+    display: block;
+    width: 100%;
+  }
+
+  .policy-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .policy-table tr {
+    border: 1px solid rgb(255 255 255 / 0.1);
+    border-radius: 0.75rem;
+    margin-bottom: 0.75rem;
+    padding: 0.75rem;
+    background: rgb(255 255 255 / 0.03);
+  }
+
+  .policy-table td {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    border: 0;
+  }
+
+  .policy-table td:first-child::before,
+  .policy-table td:last-child::before {
+    display: block;
+    font-size: 0.75rem;
+    letter-spacing: 0.02em;
+    color: rgb(255 255 255 / 0.5);
+    margin-bottom: 0.25rem;
+  }
+
+  .policy-table td:first-child::before {
+    content: var(--policy-col-1);
+  }
+
+  .policy-table td:last-child::before {
+    content: var(--policy-col-2);
+    margin-top: 0.5rem;
+  }
+}

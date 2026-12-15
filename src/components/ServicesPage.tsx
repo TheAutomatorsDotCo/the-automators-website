@@ -526,37 +526,6 @@ export function ServicesPage() {
       {/* Spacer */}
       <div className="h-20 sm:h-32"></div>
 
-      {/* Success Stories */}
-      <section className="relative pt-10 pb-16 sm:pb-20 px-4 sm:px-6 lg:px-8">
-        <div className="container mx-auto max-w-6xl relative z-10">
-          <div className="text-center mb-12 sm:mb-16">
-            <h2 className="text-5xl sm:text-6xl md:text-7xl gradient-text mb-4 sm:mb-6">Success Stories</h2>
-            <p className="text-2xl sm:text-3xl text-white/60">Real results from businesses we've helped automate.</p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-4 sm:gap-6">
-            <div className="card-3d glass border border-white/10 rounded-2xl sm:rounded-3xl p-6 sm:p-8 hover:border-white/20 transition-all">
-              <div className="text-5xl sm:text-6xl gradient-text mb-3 sm:mb-4">15hrs</div>
-              <h4 className="text-white mb-2 text-lg sm:text-xl">Saved Per Week</h4>
-              <p className="text-white/60 text-lg sm:text-xl">Marketing agency automated client onboarding and reporting</p>
-            </div>
-            <div className="card-3d glass border border-white/10 rounded-2xl sm:rounded-3xl p-6 sm:p-8 hover:border-white/20 transition-all">
-              <div className="text-5xl sm:text-6xl gradient-text mb-3 sm:mb-4">95%</div>
-              <h4 className="text-white mb-2 text-lg sm:text-xl">Fewer Errors</h4>
-              <p className="text-white/60 text-lg sm:text-xl">E-commerce business eliminated manual order processing</p>
-            </div>
-            <div className="card-3d glass border border-white/10 rounded-2xl sm:rounded-3xl p-6 sm:p-8 hover:border-white/20 transition-all">
-              <div className="text-5xl sm:text-6xl gradient-text mb-3 sm:mb-4">$50k</div>
-              <h4 className="text-white mb-2 text-lg sm:text-xl">Annual Savings</h4>
-              <p className="text-white/60 text-lg sm:text-xl">Consulting firm reduced admin overhead significantly</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Spacer */}
-      <div className="h-12 sm:h-20"></div>
-
       {/* FAQ Section */}
       <section className="relative py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
         <div className="container mx-auto max-w-4xl relative z-10">

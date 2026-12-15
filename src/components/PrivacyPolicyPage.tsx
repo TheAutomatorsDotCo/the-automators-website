@@ -27,16 +27,28 @@ function PrivacyPhone() {
   );
 }
 
-const headClass = 'text-white px-3 py-3 align-bottom';
-const cellClass = 'text-white/70 align-top px-3 py-3 leading-relaxed';
+const headClass = 'text-white px-3 py-3 align-bottom whitespace-normal';
+const cellClass = 'text-white/70 align-top px-3 py-3 leading-relaxed whitespace-normal';
 const rowClass = 'border-white/10 hover:bg-white/5';
 
-function PolicyTable({ children }: { children: ReactNode }) {
+function PolicyTable({
+  columns,
+  children,
+}: {
+  columns: [string, string];
+  children: ReactNode;
+}) {
   return (
-    <div className="w-full" style={{ overflowX: 'auto' }}>
-      <Table className="text-sm" style={{ minWidth: '36rem' }}>
-        {children}
-      </Table>
+    <div
+      className="policy-table w-full"
+      style={
+        {
+          '--policy-col-1': JSON.stringify(columns[0]),
+          '--policy-col-2': JSON.stringify(columns[1]),
+        } as React.CSSProperties
+      }
+    >
+      <Table className="text-sm">{children}</Table>
     </div>
   );
 }
@@ -120,7 +132,7 @@ export function PrivacyPolicyPage() {
 
             <div>
               <h2 className="text-2xl sm:text-3xl gradient-text mb-4">3. What we collect, and where it comes from</h2>
-              <PolicyTable>
+              <PolicyTable columns={['When', 'What']}>
                 <TableHeader>
                   <TableRow className={rowClass}>
                     <TableHead className={headClass}>When</TableHead>
@@ -183,7 +195,12 @@ export function PrivacyPolicyPage() {
 
             <div>
               <h2 className="text-2xl sm:text-3xl gradient-text mb-4">4. Why we use it</h2>
-              <PolicyTable>
+              <PolicyTable
+                columns={[
+                  'Purpose',
+                  'Basis under POPIA section 11 (and GDPR article 6 where it applies)',
+                ]}
+              >
                 <TableHeader>
                   <TableRow className={rowClass}>
                     <TableHead className={headClass}>Purpose</TableHead>
@@ -359,7 +376,7 @@ export function PrivacyPolicyPage() {
 
             <div>
               <h2 className="text-2xl sm:text-3xl gradient-text mb-4">10. How long we keep it</h2>
-              <PolicyTable>
+              <PolicyTable columns={['Information', 'How long']}>
                 <TableHeader>
                   <TableRow className={rowClass}>
                     <TableHead className={headClass}>Information</TableHead>
