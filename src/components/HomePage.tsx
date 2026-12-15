@@ -116,8 +116,6 @@ export function HomePage() {
             "areaServed": "South Africa",
             "offers": {
               "@type": "AggregateOffer",
-              "priceCurrency": "USD",
-              "lowPrice": "997",
               "offerCount": "3"
             }
           }
@@ -164,22 +162,6 @@ export function HomePage() {
               >
                 Take Assessment
               </Link>
-            </div>
-
-            {/* Stats */}
-            <div className="grid grid-cols-3 gap-4 sm:gap-6 pt-6 sm:pt-8 max-w-2xl mx-auto">
-              <div className="text-center">
-                <div className="text-4xl sm:text-5xl gradient-text">99.9%</div>
-                <div className="text-base sm:text-lg text-white/60 mt-1">Uptime Reliability</div>
-              </div>
-              <div className="text-center">
-                <div className="text-4xl sm:text-5xl gradient-text">50,000+</div>
-                <div className="text-base sm:text-lg text-white/60 mt-1">Hours Automated</div>
-              </div>
-              <div className="text-center">
-                <div className="text-4xl sm:text-5xl gradient-text">98%</div>
-                <div className="text-base sm:text-lg text-white/60 mt-1">Satisfaction</div>
-              </div>
             </div>
           </div>
         </div>
@@ -321,12 +303,9 @@ export function HomePage() {
               <div className="inline-flex p-3 sm:p-4 rounded-2xl sm:rounded-3xl bg-gradient-to-br from-indigo-500 to-purple-500 text-white mb-6 sm:mb-8">
                 <Rocket className="w-10 h-10 sm:w-12 sm:h-12" />
               </div>
-              <h2 className="text-4xl sm:text-5xl md:text-6xl text-white mb-4 sm:mb-6 px-4">
+              <h2 className="text-4xl sm:text-5xl md:text-6xl text-white mb-8 sm:mb-12 px-4">
                 Ready to Transform Your Business?
               </h2>
-              <p className="text-lg sm:text-xl md:text-2xl text-white/70 mb-8 sm:mb-12 max-w-2xl mx-auto px-4">
-                Join hundreds of businesses that have automated their workflows and reclaimed their time.
-              </p>
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center mb-6">
                 <Link
                   to="/assessment"

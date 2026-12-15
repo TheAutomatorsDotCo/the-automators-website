@@ -83,9 +83,6 @@ export function VoiceAgentsPage() {
             },
             "offers": {
               "@type": "AggregateOffer",
-              "priceCurrency": "USD",
-              "lowPrice": "99",
-              "highPrice": "Custom",
               "availability": "https://schema.org/InStock",
               "url": "https://www.theautomators.co/services/voice-agents"
             }

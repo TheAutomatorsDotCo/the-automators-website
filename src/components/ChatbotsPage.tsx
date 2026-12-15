@@ -101,8 +101,6 @@ export function ChatbotsPage() {
             "operatingSystem": "Web, iOS, Android, Facebook, WhatsApp",
             "offers": {
               "@type": "Offer",
-              "price": "1497",
-              "priceCurrency": "USD",
               "availability": "https://schema.org/InStock"
             },
             "provider": {

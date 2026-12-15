@@ -280,7 +280,7 @@ export function TermsPage() {
                 </li>
                 <li>Support and any service levels are set out in your project agreement or support plan.</li>
                 <li>
-                  Our support hours are Monday to Friday, 08:00 to 17:00 SAST, excluding South African public
+                  Our support hours are Monday to Friday, 09:00 to 17:00 SAST, excluding South African public
                   holidays, unless your agreement says otherwise.
                 </li>
               </ul>
@@ -591,7 +591,7 @@ export function TermsPage() {
                 <p>The Automators (Pty) Ltd</p>
                 <p>1 Vergenoegd Bordeaux Estate, Ametis Street, Klerksdorp, North West, 2572, South Africa</p>
                 <p>Service area: South Africa</p>
-                <p>Hours: Monday to Friday, 08:00 to 17:00 SAST</p>
+                <p>Hours: Monday to Friday, 09:00 to 17:00 SAST</p>
               </div>
               <ul className="text-white/70 leading-relaxed space-y-2 list-disc list-inside ml-4">
                 <li>

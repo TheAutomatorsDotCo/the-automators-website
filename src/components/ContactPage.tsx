@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
-  Mail, MessageCircle, Phone, MapPin, Clock, Send, Users, TrendingUp,
+  Mail, MessageCircle, Phone, MapPin, Clock, Send,
   Calendar, Shield, CheckCircle, X, ArrowDown,
 } from 'lucide-react';
 import { SEO } from './SEO';
@@ -414,7 +414,7 @@ export function ContactPage() {
                     </div>
                     <div>
                       <h4 className="text-white mb-1">Business Hours</h4>
-                      <p className="text-white/60">Mon-Fri: 08:00 - 17:00 SAST</p>
+                      <p className="text-white/60">Mon to Fri 09:00 to 17:00 SAST</p>
                     </div>
                   </div>
                   <div className="flex items-start space-x-4">
@@ -627,24 +627,8 @@ export function ContactPage() {
       ================================================================= */}
       <section className="relative py-20 px-4 sm:px-6 lg:px-8">
         <div className="container mx-auto max-w-5xl relative z-10">
-          <div className="grid sm:grid-cols-3 gap-6">
-            <div className="card-3d glass border border-white/10 rounded-3xl p-8 text-center">
-              <div className="trust-stat-icon p-4 rounded-2xl bg-gradient-to-br from-indigo-500 to-purple-500 text-white">
-                <Users className="w-8 h-8" />
-              </div>
-              <div className="trust-stat-value text-5xl gradient-text mb-2">200+</div>
-              <h4 className="text-white mb-1">Happy Clients</h4>
-              <p className="text-white/60">Businesses automated</p>
-            </div>
-            <div className="card-3d glass border border-white/10 rounded-3xl p-8 text-center">
-              <div className="trust-stat-icon p-4 rounded-2xl bg-gradient-to-br from-purple-500 to-pink-500 text-white">
-                <TrendingUp className="w-8 h-8" />
-              </div>
-              <div className="trust-stat-value text-5xl gradient-text mb-2">98%</div>
-              <h4 className="text-white mb-1">Satisfaction Rate</h4>
-              <p className="text-white/60">Client satisfaction score</p>
-            </div>
-            <div className="card-3d glass border border-white/10 rounded-3xl p-8 text-center">
+          <div className="flex justify-center">
+            <div className="card-3d glass border border-white/10 rounded-3xl p-8 text-center max-w-sm w-full">
               <div className="trust-stat-icon p-4 rounded-2xl bg-gradient-to-br from-cyan-500 to-teal-500 text-white">
                 <Clock className="w-8 h-8" />
               </div>
