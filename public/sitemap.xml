@@ -92,6 +92,14 @@
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
+
+    <!-- Recommended Tools Page -->
+    <url>
+        <loc>https://www.theautomators.co/recommended-tools</loc>
+        <lastmod>2026-12-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
     
     <!-- Case Studies Main Page -->
     <url>

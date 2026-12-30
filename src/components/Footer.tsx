@@ -10,6 +10,7 @@ export function Footer() {
     { name: 'Pricing', path: '/pricing' },
     { name: 'Assessment', path: '/assessment' },
     { name: 'Case Studies', path: '/case-studies' },
+    { name: 'Recommended Tools', path: '/recommended-tools' },
     { name: 'Contact', path: '/contact' },
   ];
 

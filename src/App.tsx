@@ -70,6 +70,7 @@ const TicketsPage = lazy(() => import('./components/TicketsPage').then(m => ({ d
 const EcommerceChatbotsLandingPage = lazy(() => import('./components/EcommerceChatbotsLandingPage').then(m => ({ default: m.EcommerceChatbotsLandingPage })));
 const UnsubscribePage = lazy(() => import('./components/UnsubscribePage').then(m => ({ default: m.UnsubscribePage })));
 const NotFoundPage = lazy(() => import('./components/NotFoundPage').then(m => ({ default: m.NotFoundPage })));
+const RecommendedToolsPage = lazy(() => import('./components/RecommendedToolsPage').then(m => ({ default: m.RecommendedToolsPage })));
 
 function PageLoader() {
   return (
@@ -119,6 +120,7 @@ function AppShell() {
             <Route path="/chatbots-for-ecommerce" element={<EcommerceChatbotsLandingPage />} />
             {/* Confirm-only unsubscribe: GET never unsubscribes; POST is /api/unsubscribe */}
             <Route path="/unsubscribe" element={<UnsubscribePage />} />
+            <Route path="/recommended-tools" element={<RecommendedToolsPage />} />
             {/* 404 Page - explicit route for prerendering */}
             <Route path="/404" element={<NotFoundPage />} />
             {/* Catch-all 404 */}
