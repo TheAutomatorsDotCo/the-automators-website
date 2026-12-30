@@ -1,11 +1,38 @@
 import { Link } from 'react-router-dom';
-import { ExternalLink } from 'lucide-react';
+import { ExternalLink, Facebook, Youtube } from 'lucide-react';
 import { SEO } from './SEO';
 
-const tools = [
+type SocialLink = {
+  label: string;
+  href: string;
+  network: 'youtube' | 'facebook';
+};
+
+type Feature =
+  | string
+  | {
+      linkText: string;
+      href: string;
+      after: string;
+    };
+
+const tools: {
+  id: string;
+  name: string;
+  logoSrc: string;
+  logoAlt: string;
+  description: string;
+  features: Feature[];
+  buttonText: string;
+  buttonUrl: string;
+  accent: 'uptime' | 'plugins';
+  socials: SocialLink[];
+}[] = [
   {
     id: 'uptime-gorilla',
     name: 'Uptime Gorilla',
+    logoSrc: '/gorilla/uptime-gorilla-logo-on-dark.svg',
+    logoAlt: 'Uptime Gorilla logo',
     description:
       'If your site goes down, you want to know before your customers do. Uptime Gorilla watches your website and tells you in plain words what went wrong.',
     features: [
@@ -16,13 +43,32 @@ const tools = [
     buttonText: 'Try Uptime Gorilla free',
     buttonUrl: 'https://uptimegorilla.com/?ref=braam',
     accent: 'uptime',
+    socials: [
+      {
+        label: 'YouTube',
+        href: 'https://www.youtube.com/@uptimegorilla',
+        network: 'youtube',
+      },
+      {
+        label: 'Facebook',
+        href: 'https://www.facebook.com/uptimegorilla',
+        network: 'facebook',
+      },
+    ],
   },
   {
     id: 'gorilla-plugins',
     name: 'Gorilla Plugins',
+    logoSrc: '/gorilla/gorilla-plugins-logo-on-dark.svg',
+    logoAlt: 'Gorilla Plugins logo',
     description: 'WordPress and WooCommerce plugins that each do one job well.',
     features: [
-      'Gorilla Search Pro: product search that finds "hoodie" when a shopper types "hoddie", by name, SKU or barcode, and they host it for you',
+      {
+        linkText: 'Gorilla Search Pro',
+        href: 'https://gorillaplugins.com/gorilla-search/?ref=braaml0',
+        after:
+          ': product search that finds "hoodie" when a shopper types "hoddie", by name, SKU or barcode, with the search service included',
+      },
       'Gorilla Cache: a page cache that sets itself up',
       'Gorilla Staging Guard: makes sure your staging copy can\'t email customers or charge cards',
       'Gorilla Version Pin: locks plugins and WordPress at a version, with a note saying why',
@@ -30,8 +76,22 @@ const tools = [
     buttonText: 'See Gorilla Plugins',
     buttonUrl: 'https://gorillaplugins.com/?ref=braaml0',
     accent: 'plugins',
+    socials: [
+      {
+        label: 'Facebook',
+        href: 'https://www.facebook.com/gorillaplugins',
+        network: 'facebook',
+      },
+    ],
   },
 ];
+
+function SocialIcon({ network }: { network: SocialLink['network'] }) {
+  if (network === 'youtube') {
+    return <Youtube className="w-4 h-4" aria-hidden="true" />;
+  }
+  return <Facebook className="w-4 h-4" aria-hidden="true" />;
+}
 
 export function RecommendedToolsPage() {
   return (
@@ -68,9 +128,12 @@ export function RecommendedToolsPage() {
                 key={tool.id}
                 className="glass border border-white/10 rounded-2xl p-6 sm:p-8 recommended-tool-card"
               >
-                {/* Logo slot: swap the wordmark for an img when Gorilla DevOps sends logos. */}
                 <div className={`tool-logo-slot tool-logo-slot-${tool.accent}`} data-logo-slot={tool.id}>
-                  <h2 className="tool-wordmark">{tool.name}</h2>
+                  <h2 className="sr-only">{tool.name}</h2>
+                  <img
+                    src={tool.logoSrc}
+                    alt={tool.logoAlt}
+                  />
                 </div>
 
                 <p className="text-white/70 text-lg leading-relaxed mb-6">
@@ -78,12 +141,31 @@ export function RecommendedToolsPage() {
                 </p>
 
                 <ul className="space-y-3 mb-8 recommended-tool-features">
-                  {tool.features.map((feature) => (
-                    <li key={feature} className="flex items-start space-x-3">
-                      <span className={`recommended-tool-bullet recommended-tool-bullet-${tool.accent}`} aria-hidden="true"></span>
-                      <span className="text-white/70 text-lg leading-relaxed">{feature}</span>
-                    </li>
-                  ))}
+                  {tool.features.map((feature) => {
+                    const key = typeof feature === 'string' ? feature : feature.linkText;
+                    return (
+                      <li key={key} className="flex items-start space-x-3">
+                        <span className={`recommended-tool-bullet recommended-tool-bullet-${tool.accent}`} aria-hidden="true"></span>
+                        <span className="text-white/70 text-lg leading-relaxed">
+                          {typeof feature === 'string' ? (
+                            feature
+                          ) : (
+                            <>
+                              <a
+                                href={feature.href}
+                                target="_blank"
+                                rel="sponsored noopener"
+                                className="recommended-tool-inline-link"
+                              >
+                                {feature.linkText}
+                              </a>
+                              {feature.after}
+                            </>
+                          )}
+                        </span>
+                      </li>
+                    );
+                  })}
                 </ul>
 
                 <a
@@ -95,6 +177,22 @@ export function RecommendedToolsPage() {
                   <span>{tool.buttonText}</span>
                   <ExternalLink className="w-4 h-4" />
                 </a>
+
+                <div className="recommended-tool-socials">
+                  {tool.socials.map((social) => (
+                    <a
+                      key={social.href}
+                      href={social.href}
+                      target="_blank"
+                      rel="noopener"
+                      className="recommended-tool-social"
+                      aria-label={`${tool.name} on ${social.label}`}
+                    >
+                      <SocialIcon network={social.network} />
+                      <span>{social.label}</span>
+                    </a>
+                  ))}
+                </div>
               </article>
             ))}
           </div>

@@ -2863,36 +2863,44 @@ html {
   text-align: left;
 }
 
-.tool-wordmark {
-  display: inline-flex;
-  align-items: center;
-  margin: 0;
-  padding: 0.5rem 0.9rem;
-  border-radius: 0.75rem;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  background: rgba(255, 255, 255, 0.06);
-  color: #fff;
-  font-size: 1.05rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  line-height: 1.3;
-}
-
-.tool-logo-slot-uptime .tool-wordmark {
-  border-color: rgba(16, 185, 129, 0.45);
-  background: linear-gradient(135deg, rgba(16, 185, 129, 0.18), rgba(5, 150, 105, 0.08));
-}
-
-.tool-logo-slot-plugins .tool-wordmark {
-  border-color: rgba(168, 85, 247, 0.45);
-  background: linear-gradient(135deg, rgba(168, 85, 247, 0.18), rgba(236, 72, 153, 0.08));
-}
-
 .tool-logo-slot img {
   display: block;
-  height: 2.5rem;
+  height: auto;
   width: auto;
+  max-height: 2.75rem;
   max-width: 100%;
+}
+
+.recommended-tool-inline-link {
+  color: #818cf8;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.recommended-tool-inline-link:hover {
+  color: #a5b4fc;
+}
+
+.recommended-tool-socials {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin-top: 1rem;
+}
+
+.recommended-tool-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.875rem;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.recommended-tool-social:hover {
+  color: #fff;
 }
 
 .recommended-tool-features {
@@ -2938,6 +2946,12 @@ html {
 .recommended-tools-mention a {
   white-space: nowrap;
   flex-shrink: 0;
+}
+
+@media (max-width: 22.5rem) {
+  .recommended-tool-socials {
+    max-width: calc(100% - 8.5rem);
+  }
 }
 
 @media (min-width: 40rem) {
