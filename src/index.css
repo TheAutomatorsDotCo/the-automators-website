@@ -2831,3 +2831,142 @@ html {
     padding: 1.5rem;
   }
 }
+
+/*
+  Recommended tools page. Custom CSS because this stylesheet is a
+  pre-compiled Tailwind dump; several utilities used here are absent.
+*/
+.recommended-tools-page {
+  padding-bottom: 8.5rem;
+}
+
+.recommended-tools-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+.recommended-tool-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.tool-logo-slot {
+  display: flex;
+  align-items: center;
+  min-height: 3rem;
+  margin-bottom: 1.25rem;
+}
+
+.recommended-tools-disclosure {
+  text-align: left;
+}
+
+.tool-wordmark {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  padding: 0.5rem 0.9rem;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+
+.tool-logo-slot-uptime .tool-wordmark {
+  border-color: rgba(16, 185, 129, 0.45);
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.18), rgba(5, 150, 105, 0.08));
+}
+
+.tool-logo-slot-plugins .tool-wordmark {
+  border-color: rgba(168, 85, 247, 0.45);
+  background: linear-gradient(135deg, rgba(168, 85, 247, 0.18), rgba(236, 72, 153, 0.08));
+}
+
+.tool-logo-slot img {
+  display: block;
+  height: 2.5rem;
+  width: auto;
+  max-width: 100%;
+}
+
+.recommended-tool-features {
+  flex-grow: 1;
+}
+
+.recommended-tool-bullet {
+  flex-shrink: 0;
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 9999px;
+  margin-top: 0.65rem;
+}
+
+.recommended-tool-bullet-uptime {
+  background: linear-gradient(to right, #22c55e, #10b981);
+}
+
+.recommended-tool-bullet-plugins {
+  background: linear-gradient(to right, #a855f7, #ec4899);
+}
+
+.recommended-tool-btn {
+  width: 100%;
+  font-weight: 600;
+}
+
+.recommended-tool-btn-uptime {
+  background-image: linear-gradient(to right, #22c55e, #10b981);
+}
+
+.recommended-tool-btn-plugins {
+  background-image: linear-gradient(to right, #a855f7, #ec4899);
+}
+
+.recommended-tools-mention {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.recommended-tools-mention a {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+@media (min-width: 40rem) {
+  .recommended-tools-page {
+    padding-bottom: 7rem;
+  }
+
+  .recommended-tool-btn {
+    width: auto;
+    align-self: flex-start;
+  }
+
+  .recommended-tools-mention {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+}
+
+@media (min-width: 48rem) {
+  .recommended-tools-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  .recommended-tools-page {
+    padding-bottom: 6.5rem;
+  }
+}

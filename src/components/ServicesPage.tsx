@@ -448,6 +448,29 @@ export function ServicesPage() {
       {/* Spacer */}
       <div className="h-20 sm:h-32"></div>
 
+      {/* Recommended Tools Brief Mention */}
+      <section className="relative py-16 px-4 sm:px-6 lg:px-8">
+        <div className="container mx-auto max-w-4xl relative z-10">
+          <div className="glass border border-white/10 rounded-2xl p-6 sm:p-8 recommended-tools-mention">
+            <div>
+              <h3 className="text-white text-xl mb-2">Tools we recommend</h3>
+              <p className="text-white/70 text-lg leading-relaxed">
+                A short list of tools we recommend to the store owners and businesses we work with.
+              </p>
+            </div>
+            <Link
+              to="/recommended-tools"
+              className="inline-flex items-center text-indigo-400 hover:text-indigo-300 transition-colors text-lg"
+            >
+              See recommended tools →
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Spacer */}
+      <div className="h-12 sm:h-20"></div>
+
       {/* Affordable Pricing Philosophy */}
       <section className="relative pt-10 pb-16 sm:pb-20 px-4 sm:px-6 lg:px-8">
         <div className="container mx-auto max-w-6xl relative z-10">

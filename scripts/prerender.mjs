@@ -106,6 +106,7 @@ const ROUTES = [
   '/tickets',
   '/chatbots-for-ecommerce',
   '/unsubscribe',
+  '/recommended-tools',
   '/404',
 ];
 
